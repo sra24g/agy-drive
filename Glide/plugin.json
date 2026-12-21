@@ -1,0 +1,7 @@
+{
+  "name":"glide",
+  "logo":"assets/logo.svg", "displayName":"Agy Drive",
+  "version":"0.1.0",
+  "description":"Concise voice desktop tasks using existing CS and AGY Browser."
+}
+
